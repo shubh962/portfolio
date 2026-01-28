@@ -1,0 +1,86 @@
+:root {
+  --primary:#0a2540;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --border:#e2e8f0;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}
+
+body{background:var(--bg);color:#2c3e50}
+
+.container{max-width:1100px;margin:auto}
+
+.hero{
+  background:linear-gradient(135deg,var(--primary),#1b4f72);
+  color:#fff;
+  padding:100px 20px;
+  text-align:center;
+}
+
+.subtitle{margin:10px 0 20px}
+
+.social-links{display:flex;gap:20px;justify-content:center;margin-bottom:20px}
+.social-links a{color:#fff;text-decoration:none;font-weight:600}
+
+.hero-buttons{display:flex;gap:15px;justify-content:center}
+
+.btn-primary{
+  background:#fff;color:var(--primary);
+  padding:12px 28px;border-radius:6px;
+  text-decoration:none;font-weight:600
+}
+
+.btn-outline{
+  background:transparent;border:2px solid #fff;
+  color:#fff;padding:12px 28px;border-radius:6px;
+  cursor:pointer
+}
+
+.section{padding:70px 20px}
+.section-alt{background:#fff}
+
+h2{margin-bottom:20px}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px
+}
+
+.card{
+  background:var(--card);
+  padding:22px;
+  border-radius:6px;
+  border:1px solid var(--border)
+}
+
+.skill-card{border-left:4px solid var(--primary)}
+
+.label{
+  display:inline-block;
+  font-size:0.75rem;
+  background:#2ecc71;color:#fff;
+  padding:4px 10px;border-radius:20px;
+  margin-bottom:10px
+}
+
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.badges span{background:#eaf0f6;padding:5px 10px;border-radius:4px;font-size:0.75rem}
+
+.link{display:inline-block;margin-top:10px;color:var(--primary);font-weight:600;text-decoration:none}
+
+ul{padding-left:18px;margin-top:10px}
+li{margin-bottom:6px}
+
+.list{list-style:none;padding-left:0}
+.list li{margin-bottom:10px}
+
+footer{text-align:center;padding:20px;font-size:0.9rem}
+
+.resume-modal{
+  position:fixed;inset:0;background:rgba(0,0,0,.7);
+  display:none;justify-content:center;align-items:center
+}
+.resume-modal iframe{width:85%;height:85%}
+.resume-modal button{position:absolute;top:20px;right:20px}
